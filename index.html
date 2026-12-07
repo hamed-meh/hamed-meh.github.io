@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hamed Almehdhar - Portfolio</title>
+<link rel="stylesheet" href="css/style.css">
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<!-- Font Awesome Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="navbar">
+  <div class="nav-content">
+    <a href="#" class="logo">Hamed Almehdhar</a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certificates">Certificates</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+  <div class="hero-content">
+    <h1>Hi, I’m <span class="highlight">Hamed Almehdhar</span></h1>
+    <p class="tagline">Computer Science Student | Software Engineering &amp; AI</p>
+    <p class="intro">Welcome to my portfolio! I’m passionate about turning real problems into working systems, from a sports booking platform to search, logic and probabilistic reasoning.</p>
+    <div class="hero-buttons">
+      <a href="#projects" class="btn btn-primary">View My Work</a>
+      <a href="#contact" class="btn btn-secondary">Contact Me</a>
+    </div>
+  </div>
+  <div class="hero-image">
+    <img src="images/profile.jpg" alt="Hamed Almehdhar">
+  </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about">
+  <h2 class="section-title">About Me</h2>
+  <div class="about-content">
+    <div class="about-text">
+      <p>Hello! I’m a Computer Science student at Effat University, focusing on software engineering and artificial intelligence.</p>
+      <p>This semester I co-authored a full Software Requirements Specification for PlayGCC, a multi-sport booking and matchmaking platform for Saudi Arabia, and built AI labs in Python covering search, logic and Bayesian networks.</p>
+    </div>
+    <div class="about-info">
+      <div class="info-item"><i class="fas fa-graduation-cap"></i><span>BSc Computer Science, Effat University</span></div>
+      <div class="info-item"><i class="fas fa-map-marker-alt"></i><span>Jeddah, Saudi Arabia</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills Section -->
+<section id="skills" class="skills">
+  <h2 class="section-title">My Skills</h2>
+  <div class="skills-container">
+    <div class="skill-category">
+      <h3><i class="fas fa-code"></i> Programming &amp; AI</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">Jupyter</span>
+        <span class="skill-tag">pgmpy</span>
+        <span class="skill-tag">Search algorithms</span>
+        <span class="skill-tag">Logic &amp; probability</span>
+      </div>
+    </div>
+    <div class="skill-category">
+      <h3><i class="fas fa-diagram-project"></i> Software Engineering</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Requirements engineering</span>
+        <span class="skill-tag">UML</span>
+        <span class="skill-tag">Feasibility studies</span>
+        <span class="skill-tag">System architecture</span>
+      </div>
+    </div>
+    <div class="skill-category">
+      <h3><i class="fas fa-screwdriver-wrench"></i> Tools &amp; Collaboration</h3>
+      <div class="skill-tags">
+        <span class="skill-tag">Git &amp; GitHub</span>
+        <span class="skill-tag">LaTeX / Overleaf</span>
+        <span class="skill-tag">DevOps fundamentals</span>
+        <span class="skill-tag">Teamwork</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects Section -->
+<section id="projects" class="projects">
+  <h2 class="section-title">My Projects</h2>
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <div class="project-image"><img src="images/uml-usecase.png" alt="PlayGCC use case diagram"></div>
+      <div class="project-info">
+        <h3>PlayGCC: Booking &amp; Matchmaking Platform</h3>
+        <p>Multi-sport (padel, tennis, football, swimming) booking and player matchmaking for Saudi Arabia. A 137-page SRS with 69 SMART requirements, 11 use cases and a browser prototype. Built with Hasan Albaiti and Moayad Omar.</p>
+        <div class="project-tech"><span>SRS</span><span>UML</span><span>NestJS</span><span>PostgreSQL</span></div>
+        <div class="project-links">
+          <a href="https://github.com/hamed-meh/Cs3151"><i class="fab fa-github"></i> Code</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-image"><img src="images/uml-sequence.png" alt="Booking sequence diagram"></div>
+      <div class="project-info">
+        <h3>PlayGCC Design Models</h3>
+        <p>Use case, sequence and state diagrams for booking a slot: an exclusion constraint blocks overlapping holds, shares are validated and unpaid holds expire after 15 minutes.</p>
+        <div class="project-tech"><span>Sequence diagram</span><span>State diagram</span></div>
+        <div class="project-links">
+          <a href="https://github.com/hamed-meh/Cs3151"><i class="fab fa-github"></i> Code</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="project-card">
+      <div class="project-image"><img src="images/uml-state.png" alt="Booking lifecycle state diagram"></div>
+      <div class="project-info">
+        <h3>CS3081 Artificial Intelligence Labs</h3>
+        <p>Maze search (BFS and DFS), propositional logic puzzles solved by model checking, and Bayesian networks comparing exact inference with rejection sampling.</p>
+        <div class="project-tech"><span>Python</span><span>pgmpy</span><span>Logic</span><span>Search</span></div>
+        <div class="project-links">
+          <a href="https://github.com/hamed-meh/cs3081"><i class="fab fa-github"></i> Code</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Certificates Section -->
+<section id="certificates" class="certificates">
+  <h2 class="section-title">Certificates</h2>
+  <div class="cert-grid">
+    <a class="cert-card" href="https://coursera.org/verify/6XCDQ1GH4JD9"><img src="images/cert-devops.jpg" alt="Introduction to DevOps certificate"><h3>Introduction to DevOps</h3><span>IBM · Coursera · Apr 2026</span></a>
+    <a class="cert-card" href="https://coursera.org/verify/60E86USIW25D"><img src="images/cert-python.jpg" alt="Python for Data Science, AI and Development certificate"><h3>Python for Data Science, AI &amp; Development</h3><span>IBM · Coursera · Apr 2026</span></a>
+    <a class="cert-card" href="https://coursera.org/verify/K6SZAJHML7XR"><img src="images/cert-sdg.jpg" alt="Sustainable Development Goals certificate"><h3>The Sustainable Development Goals</h3><span>University of Copenhagen · Coursera · Oct 2026</span></a>
+    <a class="cert-card" href="https://coursera.org/verify/LVDSHUO6MPL5"><img src="images/cert-cultural.jpg" alt="Cultural Intelligence certificate"><h3>Cultural Intelligence</h3><span>Macquarie University · Coursera · Oct 2026</span></a>
+    <a class="cert-card" href="https://coursera.org/verify/DZ3K464BXKVY"><img src="images/cert-grammar.jpg" alt="Grammar and Punctuation certificate"><h3>Grammar and Punctuation</h3><span>UC Irvine · Coursera · Nov 2026</span></a>
+  </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="contact">
+  <h2 class="section-title">Get In Touch</h2>
+  <div class="contact-content">
+    <p>I’m currently looking for opportunities!</p>
+    <div class="contact-methods">
+      <a href="https://github.com/hamed-meh" class="contact-item"><i class="fab fa-github"></i><span>GitHub</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <p>&copy; 2026 Hamed Almehdhar. All rights reserved.</p>
+  <div class="social-links">
+    <a href="https://github.com/hamed-meh" aria-label="GitHub"><i class="fab fa-github"></i></a>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

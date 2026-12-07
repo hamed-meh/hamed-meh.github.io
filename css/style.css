@@ -1,0 +1,120 @@
+/* CSS Variables for Easy Customization */
+:root {
+  --primary-color: #2a6b22;
+  --primary-dark: #1f5319;
+  --text-color: #1f2937;
+  --text-light: #6b7280;
+  --bg-color: #ffffff;
+  --bg-light: #f1f7ef;
+  --gradient: linear-gradient(135deg, #2a6b22 0%, #3f9a35 100%);
+  --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  --transition: all 0.3s ease;
+}
+
+/* Reset Styles */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { font-family: 'Poppins', sans-serif; line-height: 1.6; color: var(--text-color); }
+
+/* Navigation */
+.navbar {
+  position: fixed; top: 0; left: 0; right: 0;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: var(--shadow);
+  z-index: 1000;
+  padding: 1rem 0;
+}
+.nav-content {
+  max-width: 1200px; margin: 0 auto; padding: 0 2rem;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.logo { font-size: 1.5rem; font-weight: 700; color: var(--primary-color); text-decoration: none; }
+.nav-links { display: flex; list-style: none; gap: 2rem; }
+.nav-links a { font-weight: 500; text-decoration: none; color: var(--text-color); transition: var(--transition); }
+.nav-links a:hover, .nav-links a.active { color: var(--primary-color); }
+
+/* Hero Section */
+.hero {
+  min-height: 100vh; display: flex; align-items: center; justify-content: space-between;
+  padding: 120px 10% 80px; background: var(--bg-light);
+}
+.hero-content { flex: 1; max-width: 600px; }
+.hero-content h1 { font-size: 3rem; font-weight: 700; margin-bottom: 1rem; line-height: 1.2; }
+.highlight { background: var(--gradient); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.tagline { font-size: 1.25rem; font-weight: 500; margin-bottom: 1rem; }
+.intro { color: var(--text-light); margin-bottom: 2rem; }
+.hero-buttons { display: flex; gap: 1rem; flex-wrap: wrap; }
+.hero-image img {
+  width: 350px; height: 350px; object-fit: cover; border-radius: 50%;
+  border: 5px solid white; box-shadow: var(--shadow);
+}
+
+/* Buttons */
+.btn { padding: 0.875rem 2rem; border-radius: 50px; font-weight: 600; transition: var(--transition); text-decoration: none; display: inline-block; }
+.btn-primary { background: var(--gradient); color: white; }
+.btn-secondary { border: 2px solid var(--primary-color); color: var(--primary-color); }
+.btn:hover { transform: translateY(-3px); }
+
+/* Section Styles */
+section { padding: 100px 10%; }
+.section-title { font-size: 2.5rem; text-align: center; margin-bottom: 3rem; }
+
+/* About */
+.about { background: var(--bg-color); }
+.about-content { display: grid; grid-template-columns: 2fr 1fr; gap: 3rem; align-items: start; }
+.about-text p { margin-bottom: 1rem; color: var(--text-light); }
+.info-item { display: flex; align-items: center; gap: 1rem; background: var(--bg-light); padding: 1rem 1.25rem; border-radius: 12px; margin-bottom: 1rem; }
+.info-item i { color: var(--primary-color); }
+
+/* Skills */
+.skills { background: var(--bg-light); }
+.skills-container { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; }
+.skill-category { background: white; padding: 2rem; border-radius: 15px; box-shadow: var(--shadow); }
+.skill-category h3 { margin-bottom: 1rem; }
+.skill-category h3 i { color: var(--primary-color); margin-right: 0.4rem; }
+.skill-tag { background: var(--bg-light); padding: 0.5rem 1rem; border-radius: 25px; display: inline-block; margin: 0.25rem; }
+
+/* Projects Grid */
+.projects-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem; }
+.project-card { background: white; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow); transition: var(--transition); }
+.project-card:hover { transform: translateY(-10px); }
+.project-image { height: 220px; background: #fff; border-bottom: 1px solid #e5e7eb; display: flex; align-items: center; justify-content: center; }
+.project-image img { max-width: 100%; max-height: 100%; object-fit: contain; }
+.project-info { padding: 1.5rem; }
+.project-info h3 { margin-bottom: 0.5rem; }
+.project-info p { color: var(--text-light); font-size: 0.95rem; margin-bottom: 1rem; }
+.project-tech span { background: var(--bg-light); color: var(--primary-color); padding: 0.2rem 0.8rem; border-radius: 20px; font-size: 0.8rem; font-weight: 600; margin-right: 0.4rem; display: inline-block; margin-bottom: 0.4rem; }
+.project-links a { color: var(--primary-color); font-weight: 600; text-decoration: none; margin-right: 1rem; }
+
+/* Certificates */
+.certificates { background: var(--bg-light); }
+.cert-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 2rem; }
+.cert-card { background: white; border-radius: 15px; padding: 1rem; box-shadow: var(--shadow); text-decoration: none; color: inherit; transition: var(--transition); display: block; }
+.cert-card:hover { transform: translateY(-6px); }
+.cert-card img { width: 100%; height: auto; border-radius: 8px; border: 1px solid #e5e7eb; margin-bottom: 0.75rem; }
+.cert-card h3 { font-size: 1rem; }
+.cert-card span { color: var(--text-light); font-size: 0.85rem; }
+
+/* Contact */
+.contact { text-align: center; }
+.contact-content p { margin-bottom: 1.5rem; color: var(--text-light); }
+.contact-item { display: inline-flex; align-items: center; gap: 0.6rem; background: var(--gradient); color: white; padding: 0.875rem 2rem; border-radius: 50px; text-decoration: none; font-weight: 600; margin: 0.4rem; }
+
+/* Footer */
+.footer { background: var(--text-color); color: white; padding: 2rem 10%; display: flex; justify-content: space-between; align-items: center; }
+.social-links a { color: white; font-size: 1.4rem; margin-left: 1rem; }
+
+/* Responsive Design for Mobile */
+@media (max-width: 768px) {
+  .nav-content { flex-direction: column; gap: 0.5rem; padding: 0 1rem; }
+  .nav-links { gap: 1rem; overflow-x: auto; max-width: 100%; white-space: nowrap; font-size: 0.9rem; }
+  .hero { flex-direction: column-reverse; text-align: center; padding-top: 140px; }
+  .hero-buttons { justify-content: center; }
+  .hero-content h1 { font-size: 2rem; }
+  .hero-image img { width: 250px; height: 250px; margin-bottom: 2rem; }
+  .about-content { grid-template-columns: 1fr; }
+  .projects-grid { grid-template-columns: 1fr; }
+  .footer { flex-direction: column; gap: 1rem; text-align: center; }
+  .social-links a { margin: 0 0.5rem; }
+}
